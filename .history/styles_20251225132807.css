@@ -1,0 +1,59 @@
+:root {
+  --main-bg: #0d192c;
+  --card-bg: #15263f;
+  --soft-blue: #8bacd9;
+  --cyan: #00fff8;
+}
+
+.nft-card {
+  background-color: var(--card-bg);
+  width: 320px;
+  padding: 24px; /* Espacio interno de la tarjeta */
+  border-radius: 15px;
+  display: flex;
+  flex-direction: column;
+  gap: 16px; /* Reduciendo este número "pegas" más los elementos entre sí */
+}
+
+.image-container img {
+  width: 100%;
+  border-radius: 10px;
+  display: block;
+}
+
+h1 {
+  color: white;
+  font-size: 22px;
+  margin-bottom: 12px; /* Espacio bajo el título */
+}
+
+p {
+  color: var(--soft-blue);
+  font-size: 16px;
+  line-height: 1.5;
+  margin: 0; /* Eliminamos márgenes por defecto para controlar el pegado */
+}
+
+.stats {
+  display: flex;
+  justify-content: space-between;
+  margin-top: 10px; /* Ajusta qué tan cerca está de la descripción */
+}
+
+hr {
+  border: 0;
+  border-top: 1px solid #2e445e;
+  margin: 8px 0; /* Controla el pegado de la línea divisoria */
+}
+
+.author {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.author img {
+  width: 30px;
+  border: 1px solid white;
+  border-radius: 50%;
+}
